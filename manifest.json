@@ -1,0 +1,18 @@
+{
+  "name": "TableTopia — Mythic Tabletop & Puzzle Suite",
+  "short_name": "TableTopia",
+  "description": "Tablet-first 2–4 player pass-and-play board games with mythical creature pieces + 5 single-player logic puzzles.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0e14",
+  "theme_color": "#0b0e14",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
